@@ -60,12 +60,12 @@ The Firedrake documentation on [extruded meshes](https://www.firedrakeproject.or
 
 Here are some capabilities of the `StokesExtrude` class:
   1. The most important functionality is geometric.  One can set the upper and lower surface elevation/location from given fields (scalar `Function`) on the base mesh, or from scalar constants.
-  1. Tools are provided to go back and forth between fields defined over the base mesh versus trace values at the top and bottom of the extruded mesh.  These can be in the `R` space of the extruded mesh.
-  1. Zero-height columns are allowed.  The classes `PinchColumnPressure` and `PinchColumnVelocity` are defined for this purpose.  They adds conditions similar to Dirichlet conditions for all degrees of freedom, e.g. velocities and pressures, which are in zero-height columns.
-  1. At initialization, the class can create a mesh hierarchy (from a base mesh hierarchy) for geometric multigrid.
-  1. One can set a variety of Dirichlet and Neumann boundary conditions.  The user is responsible for choosing a well-posed problem; e.g. typically some Dirichlet conditions should be set.
-  1. One can set classical Taylor-Hood (P2 x P1), higher-order Taylor-Hood, or P2 x DG0.
-  1. Tests and examples are provide with linear and power-law viscosity; the latter is for glaciers.
+  2. Zero-height columns are allowed.  The classes `PinchColumnPressure` and `PinchColumnVelocity` are defined for this purpose.  They adds conditions similar to Dirichlet conditions for all degrees of freedom, e.g. velocities and pressures, which are in zero-height columns.
+  3. Tools are provided to go back and forth between fields defined over the base mesh versus trace values at the top and bottom of the extruded mesh.  These can be in the `R` space of the extruded mesh.
+  4. At initialization, the class can create a mesh hierarchy (from a base mesh hierarchy) for geometric multigrid.
+  5. One can set a variety of Dirichlet and Neumann boundary conditions.  The user is responsible for choosing a well-posed problem; e.g. typically some Dirichlet conditions should be set.
+  6. One can set classical Taylor-Hood (P2 x P1), higher-order Taylor-Hood, or P2 x DG0.
+  7. Tests and examples are provide with linear and power-law viscosity; the latter is for glaciers.
 
 Note that the user provides the weak form itself.
 
